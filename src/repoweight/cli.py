@@ -199,7 +199,7 @@ def cmd_diet(args: argparse.Namespace) -> int:
         if unknown:
             print(
                 f"repoweight: unknown tool(s) for --write: {', '.join(unknown)} "
-                f"(choose from cursor, aider, gemini, claude)",
+                f"(choose from {', '.join((*IGNORE_FILES, 'claude'))})",
                 file=sys.stderr,
             )
             return 2
