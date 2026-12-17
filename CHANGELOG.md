@@ -5,6 +5,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Detect additional Swift, Terraform, R, Julia and Paket lockfiles and generated .NET files.
+
 ### Fixed
 
 - Add keyboard navigation and focus indicators to the HTML treemap.
@@ -12,6 +16,8 @@ All notable changes to this project are documented here. The format follows
 ## [0.1.0] - 2026-12-17
 
 ### Added
+
+- Support Windsurf and Continue ignore files in `diet --write`.
 
 - `repoweight scan`: weighs every file in tokens and prints a terminal report with context-window fit (8K to 2M),
   categories, heaviest directories and files, and a diet summary.
