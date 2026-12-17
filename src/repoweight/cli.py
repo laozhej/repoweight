@@ -88,7 +88,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--write",
         default=None,
         metavar="TOOLS",
-        help="comma-separated: cursor,aider,gemini,claude. Merges into existing files.",
+        help="comma-separated: cursor,aider,gemini,codeium,continue,claude. Merges into existing files.",
     )
 
     b = sub.add_parser("badge", help="write a token weight SVG badge")
@@ -206,7 +206,7 @@ def cmd_diet(args: argparse.Namespace) -> int:
         if unknown:
             print(
                 f"repoweight: unknown tool(s) for --write: {', '.join(unknown)} "
-                f"(choose from cursor, aider, gemini, claude)",
+                f"(choose from {', '.join((*IGNORE_FILES, 'claude'))})",
                 file=sys.stderr,
             )
             return 2
